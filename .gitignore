@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Generated project outputs (user-specific, not part of source)
+generated_project/
+generated_project_*/
+
+# Hugging Face model cache (large binary files)
+.cache/
+models/
+*.bin
+*.safetensors
+*.gguf
+
+# Pasted content / debug logs (not part of source)
+pasted_content*.txt
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs
+*.log
+logs/
+
+# Terraform state (user-specific)
+*.tfstate
+*.tfstate.backup
+*.tfvars
+.terraform/
+.terraform.lock.hcl
+
+# Test images (user-provided diagrams)
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.bmp
+# Uncomment to track example images:
+# !examples/*.png
+# !docs/images/*.png
+
+# Compiled output / archives
+*.zip
+*.tar.gz
+*.tar.bz2

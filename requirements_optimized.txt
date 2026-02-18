@@ -1,0 +1,54 @@
+# Schema-to-Service Requirements
+# Optimized for 8GB VRAM GPU (RTX 4060)
+
+# ============================================================================
+# CORE DEPENDENCIES (Required)
+# ============================================================================
+
+# PyTorch (CUDA 12.1 - adjust for your CUDA version)
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Transformers (for vision models)
+transformers>=4.57.0
+accelerate>=0.20.0
+
+# Vision model utilities
+qwen-vl-utils
+
+# Image processing
+Pillow>=10.0.0
+
+# Code generation
+pyyaml>=6.0
+fastapi>=0.104.0
+uvicorn>=0.24.0
+
+# ============================================================================
+# OPTIONAL: vLLM (May cause VRAM issues on 8GB)
+# ============================================================================
+# Uncomment ONLY if you have >12GB VRAM or want to experiment
+# vllm>=0.5.0
+
+# ============================================================================
+# OPTIONAL: 4-bit Quantization (For larger models on 8GB)
+# ============================================================================
+# Uncomment if you want to use 7B models with 4-bit quantization
+# bitsandbytes>=0.41.0
+# peft>=0.5.0
+
+# ============================================================================
+# OPTIONAL: Alternative Vision Models
+# ============================================================================
+# These are pulled automatically when specified via --model flag:
+# - Qwen/Qwen2-VL-2B-Instruct (Recommended for 8GB)
+# - microsoft/Phi-3.5-vision-instruct
+# - Qwen/Qwen3-VL-4B-Thinking-FP8 (Default, may need optimization)
+
+# ============================================================================
+# DEVELOPMENT TOOLS (Optional)
+# ============================================================================
+# pytest>=7.0.0  # For testing
+# black>=23.0.0  # Code formatting
+# ruff>=0.1.0    # Linting

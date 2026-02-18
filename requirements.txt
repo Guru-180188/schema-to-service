@@ -1,0 +1,9 @@
+vllm
+transformers>=4.57.0
+qwen_vl_utils
+pyyaml
+fastapi
+uvicorn
+torch
+torchvision
+torchaudio
